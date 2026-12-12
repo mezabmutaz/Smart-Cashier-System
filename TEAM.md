@@ -26,6 +26,8 @@ Ahmad Ali El-Samahy
 13. Youssef Hany Ismail
 14. Mohamed Elsayed Fayik
 15. Pola Fady Shawky
+16. El-Saeed Mahmoud Mohamed
+17. Adel Ali Fawzi
 
 ## Team Responsibilities
 
