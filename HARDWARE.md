@@ -1,69 +1,80 @@
-# Hardware Components
+# Hardware Documentation
 
 ## 1. Introduction
 
-This section provides an overview of the hardware components used in the Smart Cashier System project. It describes the main components and their expected functions.
+This document provides an overview of the hardware components used in the Smart Cashier System project. It describes the main components and their general functions within the system.
 
 ## 2. Hardware Components
 
 ### 2.1 ESP32
 
-![ESP32](esp32jpg.webp)
+![ESP32](images/esp32jpg.webp)
 
-**Function:**
-The ESP32 is a microcontroller board used to control and communicate with electronic components in the system.
+**Description:**
+
+The ESP32 is a microcontroller board used in embedded systems. It provides processing and communication capabilities and can interact with connected electronic components.
 
 ### 2.2 ESP32-CAM
 
-![ESP32-CAM](esp32_cam.webp)
+![ESP32-CAM](images/esp32_cam.webp)
 
-**Function:**
-The ESP32-CAM is a camera module that can be used for image capturing and visual processing.
+**Description:**
+
+The ESP32-CAM is a compact development board that includes a camera module. It can be used for image capturing and camera-based applications.
 
 ### 2.3 IR Sensor
 
-![IR Sensor](ir-sensor.jpg)
+![IR Sensor](images/ir-sensor.jpg)
 
-**Function:**
-The IR sensor can detect the presence of nearby objects, depending on its type and configuration.
+**Description:**
+
+The Infrared (IR) Sensor is an electronic sensor that can detect nearby objects using infrared light. It is commonly used for object detection applications.
 
 ### 2.4 DC Motor
 
-**Function:**
-The DC motor is intended to provide mechanical movement in the system.
+**Description:**
 
-**Model:** To be confirmed.
-
-**Image:** To be added.
+A DC Motor is an electric motor that converts electrical energy into mechanical motion. It can be used to provide movement in systems such as conveyor mechanisms.
 
 ### 2.5 Motor Driver
 
-![Motor Driver](motor-driver.jpg)
+![Motor Driver](images/motor-driver.jpg)
 
-**Function:**
-The motor driver is used to control the DC motor, depending on the driver type and circuit configuration.
+**Description:**
+
+A Motor Driver is an electronic circuit used to control a DC motor. It helps provide the required power and allows the motor to be controlled by an electronic control system.
 
 ### 2.6 Power Supply
 
-![Power Supply](power-supply.jpg)
+![Power Supply](images/power-supply.jpg)
 
-**Function:**
-The power supply provides electrical energy to the system components.
+**Description:**
+
+The Power Supply provides electrical energy to the system components. It supplies the power required for the operation of the hardware.
 
 ### 2.7 Voltage Regulator
 
-![Voltage Regulator](voltage-regulator.jpg)
+![Voltage Regulator](images/voltage-regulator.jpg)
 
-**Function:**
-The voltage regulator helps provide a suitable and stable voltage for electronic components.
+**Description:**
 
-## 3. Wiring and Connections
+A Voltage Regulator is an electronic component used to maintain a stable output voltage. It helps provide suitable voltage levels for electronic components.
 
-The wiring diagram and connection details will be added after confirming the actual hardware connections.
+## 3. Hardware Overview
 
-## 4. Notes
+The Smart Cashier System includes several hardware components that support its development and operation.
 
-- The images in this document are illustrative references, not confirmed photographs of the actual project components.
-- Exact component models and specifications are still to be confirmed.
-- Actual wiring connections and power requirements will be documented after verification.
-- The additional component referred to as "TAP" will be documented after its function is clarified.
+Each component has a specific function, such as processing, object detection, image capturing, motor movement, or power regulation.
+
+The exact wiring connections and operating configuration are documented separately according to the final implemented setup.
+
+## 4. Conclusion
+
+The hardware components form the physical foundation of the Smart Cashier System. Understanding the function of each component helps explain the overall system design and implementation.
+
+---
+
+**Smart Cashier System**  
+Faculty of Artificial Intelligence  
+Kafrelsheikh University
+:::
